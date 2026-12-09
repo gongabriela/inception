@@ -104,8 +104,5 @@ This project uses two named volumes, `mariadb_data` and `wordpress_data`. Their 
 Claude Code was used as an assistant for:
 
 - guidance on creating the virtual machine and installing Docker;
-- drafting the Dockerfiles, startup scripts, service configuration, Compose file and Makefile;
 - explaining the concepts behind those files and suggesting tests;
 - drafting this README, `USER_DOC.md` and `DEV_DOC.md`.
-
-The commands and tests were run by the author in the virtual machine.
